@@ -7,6 +7,8 @@ const author = pkg.author.name
 const name = pkg.name
 
 const address = [
+  // fork 自带的版本信息（appcast 分支）：更新弹窗显示 fork 自己发的版本与说明，与 Sparkle 更新源一致；官方镜像保留作兜底
+  ['https://raw.githubusercontent.com/PZRvm/lx-music-desktop/appcast/version.json', 'direct'],
   [`https://raw.githubusercontent.com/${author}/${name}/master/publish/version.json`, 'direct'],
   ['https://registry.npmjs.org/lx-music-desktop-version-info/latest', 'npm'],
   [`https://cdn.jsdelivr.net/gh/${author}/${name}/publish/version.json`, 'direct'],
