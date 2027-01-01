@@ -10,6 +10,10 @@ const gitInfo = {
   commit_date: '',
 }
 
+// Sparkle/fork 构建注入更新弹窗用的 version.json 地址：显式 SPARKLE_VERSION_URL 优先，
+// 否则从 SPARKLE_FEED_URL 派生同目录的 version.json；都没设则为空，列表与上游原版一致
+const sparkleVersionUrl = process.env.SPARKLE_VERSION_URL || (process.env.SPARKLE_FEED_URL ? process.env.SPARKLE_FEED_URL.replace(/[^/]+$/, 'version.json') : '')
+
 module.exports = merge(baseConfig, {
   mode: 'development',
   devtool: 'eval-source-map',
@@ -18,6 +22,7 @@ module.exports = merge(baseConfig, {
       'process.env': {
         NODE_ENV: '"development"',
         ELECTRON_DISABLE_SECURITY_WARNINGS: 'true',
+        SPARKLE_VERSION_URL: JSON.stringify(sparkleVersionUrl),
       },
       // ENVIRONMENT: 'process.env',
       __VUE_OPTIONS_API__: 'true',

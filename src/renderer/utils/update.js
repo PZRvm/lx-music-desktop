@@ -6,9 +6,12 @@ import pkg from '../../../package.json'
 const author = pkg.author.name
 const name = pkg.name
 
+const sparkleVersionUrl = process.env.SPARKLE_VERSION_URL
+
 const address = [
-  // fork 自带的版本信息（appcast 分支）：更新弹窗显示 fork 自己发的版本与说明，与 Sparkle 更新源一致；官方镜像保留作兜底
-  ['https://raw.githubusercontent.com/PZRvm/lx-music-desktop/appcast/version.json', 'direct'],
+  // Sparkle/fork 构建在构建期注入 SPARKLE_VERSION_URL（由 SPARKLE_FEED_URL 派生或显式设置）时，
+  // 弹窗优先读同更新源分支的 version.json；未配置则不插入这一项，列表与上游原版一致，官方镜像保留兜底
+  ...(sparkleVersionUrl ? [[sparkleVersionUrl, 'direct']] : []),
   [`https://raw.githubusercontent.com/${author}/${name}/master/publish/version.json`, 'direct'],
   ['https://registry.npmjs.org/lx-music-desktop-version-info/latest', 'npm'],
   [`https://cdn.jsdelivr.net/gh/${author}/${name}/publish/version.json`, 'direct'],
