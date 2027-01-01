@@ -3,14 +3,14 @@
   <channel>
     <title>lx-music-desktop</title>
     <item>
-      <title>2.12.8</title>
-      <pubDate>Wed, 30 Dec 2026 08:46:43 GMT</pubDate>
-      <sparkle:version>2.12.8</sparkle:version>
-      <sparkle:shortVersionString>2.12.8</sparkle:shortVersionString>
+      <title>2.12.10</title>
+      <pubDate>Fri, 01 Jan 2027 11:52:44 GMT</pubDate>
+      <sparkle:version>2.12.10</sparkle:version>
+      <sparkle:shortVersionString>2.12.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <sparkle:fullReleaseNotesLink>https://github.com/PZRvm/lx-music-desktop/releases</sparkle:fullReleaseNotesLink>
-      <sparkle:releaseNotesLink>https://github.com/PZRvm/lx-music-desktop/releases/download/v2.12.8/release-notes-2.12.8-arm64.md</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/PZRvm/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8-arm64.zip" length="131941657" type="application/octet-stream" sparkle:edSignature="yZ2pVqN8qDy7z9Blo+nVNcB2bGijHp7jml/mTSO9em6irlRGBHTftetlFZ/8c/L2RdhlMcof53P3/aueqU8NDw==" />
+      <sparkle:releaseNotesLink>https://github.com/PZRvm/lx-music-desktop/releases/download/v2.12.10/release-notes-2.12.10-arm64.md</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/PZRvm/lx-music-desktop/releases/download/v2.12.10/lx-music-desktop-2.12.10-arm64.zip" length="138314652" type="application/octet-stream" sparkle:edSignature="tBF3STZCX0W06Etpnjk9zzjfNcYQYAVtdTOFqvYesdGNmIbvEHMuTn/UkDN2CBfN1Hid9Ncbg6WWrWY+/i1+Dw==" />
     </item>
   </channel>
 </rss>
