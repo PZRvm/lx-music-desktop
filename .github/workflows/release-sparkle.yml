@@ -1,9 +1,8 @@
-# Sparkle 发版 CI（fork 自用，独立于上游的 release.yml——那是 lyswhut 的 Build workflow，push master 触发，勿动勿覆盖）。
-# 链路与本地发布一致（见 book/2027-01-01-发布新版本流程.md）：
-#   tag push（v*）→ 构建双架构包 + 签 appcast + 建【草稿】Release；人工在浏览器检查并点 Publish。
-#   release published → 自动把 appcast XML 与 version.json 写到 appcast 分支（tag 必须等于 package.json 版本）。
+# macOS Sparkle 发版 CI：独立 workflow，不改动现有 release.yml。
+# 链路与本地发布一致：tag push（v*）构建双架构包 + 签 appcast + 建【草稿】Release；人工在浏览器点 Publish 后，
+# release published 事件自动把 appcast XML 与 version.json 写到 appcast 分支。
 # 测试 tag（与 package.json 版本不一致）只出草稿，appcast 更新会被版本校验拦下。
-# erk 官方 reusable workflow 不可用：sparkleOnly 模式下 kit 不提供 erk build/发布（plan.mjs:63），且本项目无 PR→main 流程。
+# 不用 erk 官方 reusable workflow：sparkleOnly 模式下 kit 不提供 erk build/发布（erk 源码 plan.mjs:63），且本项目没有 PR→main 发版流。
 name: Release Sparkle
 
 on:
